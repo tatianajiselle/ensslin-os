@@ -1,0 +1,58 @@
+.topbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 18px;
+  padding-left: max(24px, env(safe-area-inset-left, 0px));
+  padding-right: max(24px, env(safe-area-inset-right, 0px));
+}
+
+.mark {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(18px, calc(1.2vw + 8px), 26px);
+  letter-spacing: 0.01em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.topbar nav { display: flex; align-items: center; gap: 22px; }
+
+.topbar nav a {
+  font-family: var(--pixel);
+  font-size: 22px;
+  line-height: 1;
+  color: var(--dim);
+  text-decoration: none;
+}
+
+.topbar nav a:hover { color: var(--pink); }
+
+.mode-toggle {
+  font-family: var(--pixel);
+  font-size: 20px;
+  line-height: 1;
+  padding: 5px 12px 4px;
+  color: var(--ink);
+  background: var(--chip-bg);
+  border: 1px solid rgba(255, 113, 206, 0.55);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.mode-toggle:hover { background: var(--pink); color: var(--night); }
+
+@media (max-width: 640px) {
+  .topbar nav a[href="#read"] { display: none; }
+  .topbar nav { gap: 14px; }
+  .mark { font-size: 16px; white-space: nowrap; }
+  .mode-toggle { white-space: nowrap; font-size: 18px; padding: 4px 10px 3px; }
+}

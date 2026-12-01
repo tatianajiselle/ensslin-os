@@ -1,0 +1,31 @@
+.stage {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 26px;
+  padding-block: 76px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  background: var(--night);
+}
+
+.sky {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.rig {
+  position: relative;
+  width: var(--mw);
+  display: grid;
+  justify-items: center;
+}
+
+@media (max-width: 640px) {
+  .stage { min-height: auto; padding-block: 72px 36px; }
+}

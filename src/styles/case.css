@@ -1,0 +1,51 @@
+.case {
+  position: relative;
+  z-index: 2;
+  width: 112%;
+  max-width: calc(100vw - 32px);
+  height: clamp(44px, calc(var(--mw) / 9), 70px);
+  margin-top: -6px;
+  border-radius: 6px 6px 10px 10px;
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  padding: 0 6%;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 30%),
+    linear-gradient(180deg, var(--shell), var(--shell-lo));
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.7),
+    inset 0 -5px 0 rgba(91, 63, 166, 0.5),
+    0 0 0 1px rgba(91, 63, 166, 0.5),
+    0 22px 40px rgba(5, 0, 20, 0.6);
+}
+
+.drive { display: flex; align-items: center; gap: 12px; }
+
+.slot {
+  width: clamp(80px, calc(var(--mw) / 4.5), 140px);
+  height: 9px;
+  border-radius: 3px;
+  background: #241540;
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.8), 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.drive-label {
+  font-family: var(--pixel);
+  font-size: 18px;
+  color: var(--shell-deep);
+}
+
+.vents { display: flex; gap: 5px; margin-left: auto; }
+.vents i { width: 4px; height: 22px; border-radius: 2px; background: rgba(60, 35, 120, 0.45); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5); }
+
+.sticker {
+  width: 30px;
+  height: 30px;
+  transform: rotate(-12deg);
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.3));
+}
+
+@media (max-width: 640px) {
+  .case { width: 104%; }
+}

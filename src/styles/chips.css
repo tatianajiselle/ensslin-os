@@ -1,0 +1,27 @@
+.chips {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  max-width: min(100%, 1040px);
+}
+
+.chips-label { font-family: var(--pixel); font-size: 20px; color: var(--dim); margin-right: 2px; }
+
+.chips button {
+  font-family: var(--pixel);
+  font-size: 20px;
+  line-height: 1;
+  padding: 6px 12px 5px;
+  color: var(--ink);
+  background: var(--chip-bg);
+  border: 1px solid rgba(255, 113, 206, 0.45);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.chips button:hover { background: var(--pink); color: var(--night); border-color: var(--pink); }

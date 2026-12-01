@@ -1,0 +1,149 @@
+.monitor {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding: 3.6% 3.6% 0;
+  border-radius: 22px 22px 14px 14px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 28%),
+    linear-gradient(180deg, var(--shell-hi), var(--shell) 40%, var(--shell-lo));
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.8),
+    inset 0 -6px 0 rgba(91, 63, 166, 0.45),
+    inset 6px 0 12px rgba(255, 255, 255, 0.25),
+    inset -6px 0 12px rgba(91, 63, 166, 0.3),
+    0 0 0 1px rgba(91, 63, 166, 0.5),
+    0 30px 60px rgba(5, 0, 20, 0.55),
+    0 0 90px rgba(255, 113, 206, 0.25);
+}
+
+.bezel {
+  padding: 2.6%;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #2c1b52, #1a0f36);
+  box-shadow: inset 0 3px 8px rgba(0, 0, 0, 0.7), 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.screen {
+  --ph: var(--pink);
+  --ph-soft: #ffd3f1;
+  --ph-glow: rgba(255, 113, 206, 0.55);
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px / 20px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 45%, var(--crt-mid) 0%, var(--crt) 70%, var(--crt-edge) 100%);
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.9), inset 0 0 6px rgba(0, 0, 0, 0.9);
+  cursor: text;
+  font-family: var(--mono);
+  font-size: clamp(12px, calc(var(--mw) / 44), 16.5px);
+  line-height: 1.55;
+  color: var(--ph-soft);
+  text-shadow: 0 0 6px var(--ph-glow);
+}
+
+.screen.ph-cyan { --ph: var(--cyan); --ph-soft: #c9f7ff; --ph-glow: rgba(45, 226, 255, 0.55); }
+.screen.ph-mint { --ph: var(--mint); --ph-soft: #c8ffe8; --ph-glow: rgba(61, 255, 176, 0.5); }
+.screen.ph-amber { --ph: #ffb347; --ph-soft: #ffe2b3; --ph-glow: rgba(255, 179, 71, 0.5); }
+
+.glass {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background:
+    repeating-linear-gradient(0deg, var(--scan) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at 30% 18%, rgba(255, 255, 255, 0.09), transparent 45%),
+    radial-gradient(ellipse at center, transparent 60%, rgba(0, 0, 0, 0.55) 100%);
+  animation: roll 7s linear infinite;
+}
+
+@keyframes roll {
+  from { background-position: 0 0, 0 0, 0 0; }
+  to { background-position: 0 30px, 0 0, 0 0; }
+}
+
+.screen.off .term,
+.screen.off .prompt-line { visibility: hidden; }
+
+.screen.powering-off .term,
+.screen.powering-off .prompt-line { animation: crt-off 0.5s ease-in forwards; }
+
+@keyframes crt-off {
+  0% { transform: scale(1, 1); filter: brightness(1); }
+  60% { transform: scale(1, 0.004); filter: brightness(3); }
+  100% { transform: scale(0, 0.004); filter: brightness(0); }
+}
+
+.screen.booting .term { animation: crt-on 0.45s ease-out; }
+
+@keyframes crt-on {
+  0% { transform: scale(0.6, 0.004); filter: brightness(3); }
+  50% { transform: scale(1, 0.01); }
+  100% { transform: scale(1, 1); filter: brightness(1); }
+}
+
+.wake {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  padding: 8px 16px 6px;
+  font-family: var(--pixel);
+  font-size: 22px;
+  color: var(--dim);
+  background: transparent;
+  border: 1px dashed rgba(171, 156, 211, 0.4);
+  cursor: pointer;
+}
+
+.wake:hover { color: var(--pink); border-color: var(--pink); }
+
+.chin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.2% 1% 2.6%;
+}
+
+.badge {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(11px, calc(var(--mw) / 46), 14px);
+  letter-spacing: 0.04em;
+  color: var(--shell-deep);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.badge b { color: var(--hot); font-weight: 900; }
+
+.chin-right { display: flex; align-items: center; gap: 14px; }
+
+.led {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #4a2f63;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+  transition: background 0.1s, box-shadow 0.1s;
+}
+
+.led.on { background: var(--mint); box-shadow: 0 0 8px var(--mint), inset 0 -1px 1px rgba(0, 0, 0, 0.3); }
+.drive-led.on { background: var(--gold); box-shadow: 0 0 8px var(--gold); }
+
+.power {
+  width: 30px;
+  height: 18px;
+  border-radius: 4px;
+  border: 0;
+  cursor: pointer;
+  background: linear-gradient(180deg, #f6efff, #b9a2ee);
+  box-shadow: inset 0 -2px 0 rgba(91, 63, 166, 0.5), 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.power:active { transform: translateY(1px); box-shadow: inset 0 1px 2px rgba(91, 63, 166, 0.6); }
+
+@media (max-width: 640px) {
+  .screen { font-size: 12px; aspect-ratio: 4 / 3; }
+}

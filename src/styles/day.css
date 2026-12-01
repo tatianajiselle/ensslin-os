@@ -1,0 +1,47 @@
+body[data-mode="day"] {
+  --night: #f5eeff;
+  --dusk: #ebe0ff;
+  --ink: #241347;
+  --dim: #6a5a96;
+  --faint: rgba(106, 90, 150, 0.22);
+  --pink: #e8389a;
+  --hot: #e0207f;
+  --cyan: #0b8fb3;
+  --mint: #0f9d6e;
+  --gold: #c27c00;
+  --shell-hi: #f4fffc;
+  --shell: #bdeee3;
+  --shell-lo: #7ccdbd;
+  --shell-deep: #2b8676;
+  --key-hi: #fbfffe;
+  --key-lo: #d6f3ec;
+  --key-edge: #86cbbd;
+  --chip-bg: rgba(255, 255, 255, 0.72);
+  color-scheme: light;
+}
+
+body[data-mode="day"] .bezel { background: linear-gradient(180deg, #2c5f5a, #1d4744); }
+
+body[data-mode="day"] .screen {
+  --crt: #f6f0ff;
+  --crt-mid: #fffaff;
+  --crt-edge: #e3d8f6;
+  --scan: rgba(60, 30, 120, 0.05);
+  --ph: #d6267f;
+  --ph-soft: #2a1650;
+  --ph-glow: rgba(214, 38, 127, 0.12);
+  box-shadow: inset 0 0 30px rgba(80, 50, 140, 0.25), inset 0 0 4px rgba(40, 20, 80, 0.4);
+}
+
+body[data-mode="day"] .screen.ph-cyan { --ph: #0b7fa3; --ph-soft: #12304a; --ph-glow: rgba(11, 127, 163, 0.12); }
+body[data-mode="day"] .screen.ph-mint { --ph: #0c8a5e; --ph-soft: #133a2c; --ph-glow: rgba(12, 138, 94, 0.12); }
+body[data-mode="day"] .screen.ph-amber { --ph: #b56a00; --ph-soft: #3d2608; --ph-glow: rgba(181, 106, 0, 0.12); }
+
+body[data-mode="day"] .term .err { color: #c8204e; }
+body[data-mode="day"] .term .photo-wrap .photo { mix-blend-mode: normal; filter: none; }
+body[data-mode="day"] .badge b { color: #e0207f; }
+body[data-mode="day"] .chips button { color: var(--ink); }
+body[data-mode="day"] .chips button:hover { color: #fff; }
+body[data-mode="day"] .mark { color: var(--ink); }
+body[data-mode="day"] .disk { background: linear-gradient(160deg, #ffffff 0%, #e6dcff 55%, #c3b2f2 100%); }
+body[data-mode="day"] .box-front { background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(150, 230, 215, 0.85)); border-color: rgba(43, 134, 118, 0.5); color: #1f5f55; }

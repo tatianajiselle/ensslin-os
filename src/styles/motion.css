@@ -1,0 +1,4 @@
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .glass, .caret, .disk, .term .vinyl-disc, .screen.booting .term, .screen.powering-off .term, .screen.powering-off .prompt-line { animation: none; }
+}
