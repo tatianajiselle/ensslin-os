@@ -32,7 +32,7 @@ const disk = (page, label) => page.locator(".disk-box").getByRole("button", { na
 const insert = (page, label) => disk(page, label).locator(".disk-label").click();
 const opened = (page) => page.evaluate(() => window.__opened);
 const events = (page, name) => page.evaluate((name) => window.__events.filter((e) => e.event === name).map((e) => e.data), name);
-const playing = (page) => page.evaluate(() => window.synthwave.playing);
+const playing = (page) => page.evaluate(() => document.body.classList.contains("playing"));
 
 for (const { label, command, shows, opens } of disks) {
   test(`${label} runs ${command}`, async ({ page }) => {

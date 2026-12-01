@@ -23,18 +23,20 @@ The first `npm test` needs a browser: `npx playwright install chromium`.
 ## Layout
 
 ```
-index.html        page markup and the "read instead" version
+index.html          page markup and the "read instead" version
 src/
-  main.js         entry point
-  scene.js        the canvas skyline, train, bird and desk
-  synth.js        the speaker: built-in synth, or audio files when present
-  term.js         the terminal, its commands, keyboard and floppy disks
-  style.css
-public/           copied into dist/ as is
+  main.js           creates the player, the scene and the terminal
+  audio/            the speaker: audio files when present, else the built-in synth
+  scene/            the canvas window: skyline, bridge, crown sign, freeway, Caltrain, bird, desk
+  terminal/         the terminal, its commands, keyboard and floppy disks
+    commands/       profile, music, system and easter-egg commands
+  lib/              reduced motion, storage, random numbers, analytics
+  styles/           one file per part of the page, imported in order by main.css
+public/             copied into dist/ as is
   img/
-deploy/Caddyfile  production server config
-scripts/deploy.sh build and upload
-tests/            Playwright tests
+deploy/Caddyfile    production server config
+scripts/deploy.sh   build and upload
+tests/              Playwright tests
 ```
 
 ## Local-only files
