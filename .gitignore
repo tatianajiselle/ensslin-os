@@ -1,6 +1,8 @@
 .DS_Store
 node_modules/
 dist/
+test-results/
+playwright-report/
 public/audio/
 public/img/Tatiana.Ensslin.Resume.pdf
 public/key.js

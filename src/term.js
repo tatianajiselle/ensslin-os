@@ -505,7 +505,7 @@
     },
   };
 
-  const aliases = { shark: "soundshark", skip: "next", back: "prev", resume: "play", volume: "vol", softer: "quieter", nowplaying: "np", song: "np", playing: "np", loop: "repeat", random: "shuffle", playlist: "tracks", techno: "tracks", night: "moon", day: "sun", dusk: "sun", light: "sun", dark: "moon", hello: "hi", work: "now", about: "whoami", exit: "shutdown", emacs: "vim", fetch: "tfetch", neofetch: "tfetch", hobbies: "offline", email: "contact", talks: "community", cd: "ls" };
+  const aliases = { shark: "soundshark", skip: "next", back: "prev", volume: "vol", softer: "quieter", nowplaying: "np", song: "np", playing: "np", loop: "repeat", random: "shuffle", playlist: "tracks", techno: "tracks", night: "moon", day: "sun", dusk: "sun", light: "sun", dark: "moon", hello: "hi", work: "now", about: "whoami", exit: "shutdown", emacs: "vim", fetch: "tfetch", neofetch: "tfetch", hobbies: "offline", email: "contact", talks: "community", cd: "ls" };
 
   function nowPlaying() {
     const n = window.synthwave.now;
