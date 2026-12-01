@@ -13,7 +13,7 @@
 
   const EMAIL = "tatianaensslin@gmail.com";
   const LINKS = {
-    resume: "img/Tatiana.Ensslin.Resume.pdf",
+    resume: "/img/Tatiana.Ensslin.Resume.pdf",
     linkedin: "https://www.linkedin.com/in/tatianaensslin",
     medium: "https://medium.com/@tatianaensslin",
     github: "https://github.com/tatianajiselle",
@@ -149,7 +149,7 @@
     },
 
     whoami() {
-      out(`<div class="who-row"><span class="photo-wrap"><img class="photo" src="img/newMe.png" alt="Tatiana Ensslin"></span><div class="chrome"><span>Tatiana</span><span>Ensslin</span></div></div>`);
+      out(`<div class="who-row"><span class="photo-wrap"><img class="photo" src="/img/newMe.png" alt="Tatiana Ensslin"></span><div class="chrome"><span>Tatiana</span><span>Ensslin</span></div></div>`);
       out("backend engineer · distributed systems · ai engineer", "c");
       gap();
       out("Backend engineer and tech lead with 9+ years building distributed systems. At Zillow I co-architected our messaging platform from 0 to 1, and right now I'm building an LLM-based risk engine on Jev. As an AI Champion, I also help people across the company learn to work with AI.");
@@ -239,7 +239,7 @@
     },
 
     bunny() {
-      out(`<div class="bunny-row"><img class="bunny-photo" src="img/bunny.jpg" alt="A fluffy lionhead bunny resting on a quilted mat" width="440" height="440"><div><pre class="bunny-art"> (\\(\\
+      out(`<div class="bunny-row"><img class="bunny-photo" src="/img/bunny.jpg" alt="A fluffy lionhead bunny resting on a quilted mat" width="440" height="440"><div><pre class="bunny-art"> (\\(\\
  ( -.-)
  o_(")(")</pre><div class="d">this is my permanent foster</div></div></div>`);
       gap();

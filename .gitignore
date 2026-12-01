@@ -1,9 +1,11 @@
-audio/
-img/Tatiana.Ensslin.Resume.pdf
+.DS_Store
+node_modules/
+dist/
+public/audio/
+public/img/Tatiana.Ensslin.Resume.pdf
+public/key.js
+public/tracks.js
 v1/
 v2/
-.DS_Store
-_probe.html
-key.js
-tracks.js
 backups/
+_probe.html
