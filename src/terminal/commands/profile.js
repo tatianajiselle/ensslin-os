@@ -6,7 +6,7 @@ export function profileCommands(io) {
   const { out, gap, blinkDrive, openTab, soundsharkKey } = io;
   return {
     whoami() {
-      out(`<div class="who-row"><span class="photo-wrap"><img class="photo" src="/img/newMe.png" alt="Tatiana Ensslin"></span><div class="chrome"><span>Tatiana</span><span>Ensslin</span></div></div>`);
+      out(`<div class="who-row"><span class="photo-wrap"><img class="photo" src="/img/tatiana.webp" alt="Tatiana Ensslin"></span><div class="chrome"><span>Tatiana</span><span>Ensslin</span></div></div>`);
       out("backend engineer · distributed systems · ai engineer", "c");
       gap();
       out("Backend engineer and tech lead with 9+ years building distributed systems. At Zillow I co-architected our messaging platform from 0 to 1, and right now I'm building an LLM-based risk engine on Jev. As an AI Champion, I also help people across the company learn to work with AI.");
